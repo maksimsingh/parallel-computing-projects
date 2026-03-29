@@ -1,0 +1,86 @@
+{
+  "capacity": { "CPU": 3, "RAM": 1.0 },
+  "targets": ["j"],
+  "nodes": [
+    {
+      "id": "a",
+      "deps": [],
+      "action": { "type": ".py", "cmd": "file1" },
+      "resources": { "cpu": 1, "ram": 0.1 },
+      "inputs": [],
+      "outputs": []
+    },
+    {
+      "id": "b",
+      "deps": ["a"],
+      "action": { "type": ".py", "cmd": "file2" },
+      "resources": { "cpu": 1, "ram": 0.1 },
+      "inputs": [],
+      "outputs": []
+    },
+    {
+      "id": "c",
+      "deps": ["a"],
+      "action": { "type": ".py", "cmd": "file3" },
+      "resources": { "cpu": 1, "ram": 0.1 },
+      "inputs": [],
+      "outputs": []
+    },
+    {
+      "id": "d",
+      "deps": ["a"],
+      "action": { "type": ".py", "cmd": "file1" },
+      "resources": { "cpu": 1, "ram": 0.1 },
+      "inputs": [],
+      "outputs": []
+    },
+    {
+      "id": "e",
+      "deps": ["b", "c"],
+      "action": { "type": ".py", "cmd": "file2" },
+      "resources": { "cpu": 1, "ram": 0.1 },
+      "inputs": [],
+      "outputs": []
+    },
+    {
+      "id": "f",
+      "deps": ["c", "d"],
+      "action": { "type": ".py", "cmd": "file3" },
+      "resources": { "cpu": 1, "ram": 0.1 },
+      "inputs": [],
+      "outputs": []
+    },
+    {
+      "id": "g",
+      "deps": ["d"],
+      "action": { "type": ".py", "cmd": "file1" },
+      "resources": { "cpu": 1, "ram": 0.1 },
+      "inputs": [],
+      "outputs": []
+    },
+    {
+      "id": "h",
+      "deps": ["e", "f"],
+      "action": { "type": ".py", "cmd": "file2" },
+      "resources": { "cpu": 1, "ram": 0.1 },
+      "inputs": [],
+      "outputs": []
+    },
+    {
+      "id": "i",
+      "deps": ["f", "g"],
+      "action": { "type": ".py", "cmd": "file3" },
+      "resources": { "cpu": 1, "ram": 0.1 },
+      "inputs": [],
+      "outputs": []
+    },
+    {
+      "id": "j",
+      "deps": ["h", "i"],
+      "action": { "type": ".py", "cmd": "file1" },
+      "resources": { "cpu": 1, "ram": 0.1 },
+      "inputs": [],
+      "outputs": []
+    }
+  ]
+}
